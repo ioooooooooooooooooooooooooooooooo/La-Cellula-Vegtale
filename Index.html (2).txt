@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <title>La Cellula Vegetale</title>
+    <style>
+        body {
+            font-family: Georgia, serif;
+            background-color: #f4fff4;
+            margin: 0;
+            padding: 0;
+            line-height: 1.8;
+            color: #1b3b1b;
+        }
+        header {
+            background-color: #2e7d32;
+            color: white;
+            padding: 30px;
+            text-align: center;
+        }
+        section {
+            padding: 30px;
+        }
+        h2 {
+            color: #2e7d32;
+            margin-top: 40px;
+        }
+        h3 {
+            color: #1b5e20;
+        }
+        footer {
+            background-color: #2e7d32;
+            color: white;
+            text-align: center;
+            padding: 15px;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>La Cellula Vegetale</h1>
+    <p>Studio approfondito della struttura e delle funzioni</p>
+</header>
+
+<section>
+    <h2>Introduzione</h2>
+    <p>
+        La cellula vegetale è l’unità fondamentale che costituisce tutti gli organismi
+        appartenenti al regno delle piante. Ogni pianta, dal più piccolo muschio
+        fino all’albero più grande, è formata da un numero enorme di cellule vegetali
+        che lavorano insieme per permettere la vita dell’organismo.
+    </p>
+    <p>
+        La cellula vegetale è una cellula eucariotica, cioè dotata di un nucleo ben
+        definito che contiene il materiale genetico. Essa possiede strutture comuni
+        a tutte le cellule eucariotiche, ma anche alcune caratteristiche esclusive
+        che la distinguono dalla cellula animale.
+    </p>
+</section>
+
+<section>
+    <h2>La parete cellulare</h2>
+    <p>
+        Una delle caratteristiche più importanti della cellula vegetale è la
+        presenza della parete cellulare. Questa struttura si trova all’esterno
+        della membrana cellulare ed è composta principalmente da cellulosa.
+    </p>
+    <p>
+        La parete cellulare ha la funzione di proteggere la cellula, di darle forma
+        e di mantenere la rigidità necessaria affinché la pianta possa sostenersi.
+        Grazie alla parete cellulare, le piante possono crescere in altezza senza
+        collassare sotto il proprio peso.
+    </p>
+</section>
+
+<section>
+    <h2>La membrana cellulare</h2>
+    <p>
+        Subito sotto la parete cellulare si trova la membrana cellulare. Essa è una
+        struttura sottile ma fondamentale, perché regola il passaggio delle sostanze
+        in entrata e in uscita dalla cellula.
+    </p>
+    <p>
+        La membrana cellulare è selettivamente permeabile: permette il passaggio
+        di alcune sostanze e ne impedisce altre, mantenendo così l’equilibrio
+        interno della cellula.
+    </p>
+</section>
+
+<section>
+    <h2>Il citoplasma</h2>
+    <p>
+        Il citoplasma è una sostanza semifluida che riempie l’interno della cellula.
+        Al suo interno sono sospesi tutti gli organuli cellulari e avvengono
+        numerosissime reazioni chimiche indispensabili per la vita.
+    </p>
+    <p>
+        Nel citoplasma avviene il trasporto delle sostanze e la comunicazione tra
+        i diversi organuli cellulari, permettendo il corretto funzionamento
+        dell’intera cellula vegetale.
+    </p>
+</section>
+
+<section>
+    <h2>Il nucleo</h2>
+    <p>
+        Il nucleo è uno degli organuli più importanti della cellula vegetale.
+        Al suo interno è contenuto il DNA, che rappresenta il patrimonio genetico
+        dell’organismo.
+    </p>
+    <p>
+        Il nucleo controlla tutte le attività della cellula, come la crescita,
+        la riproduzione e la sintesi delle proteine. Senza il nucleo, la cellula
+        non sarebbe in grado di svolgere le sue funzioni vitali.
+    </p>
+</section>
+
+<section>
+    <h2>I cloroplasti</h2>
+    <p>
+        I cloroplasti sono organuli esclusivi delle cellule vegetali e sono
+        responsabili della fotosintesi clorofilliana. Essi contengono la clorofilla,
+        un pigmento verde capace di catturare l’energia della luce solare.
+    </p>
+    <p>
+        Durante la fotosintesi, l’energia luminosa viene trasformata in energia
+        chimica, permettendo alla pianta di produrre il proprio nutrimento a partire
+        da acqua, anidride carbonica e sali minerali.
+    </p>
+</section>
+
+<section>
+    <h2>Il vacuolo centrale</h2>
+    <p>
+        Il vacuolo centrale è una grande struttura che occupa la maggior parte
+        del volume della cellula vegetale. Al suo interno sono immagazzinate
+        acqua, sostanze nutritive e prodotti di scarto.
+    </p>
+    <p>
+        Il vacuolo contribuisce a mantenere la pressione interna della cellula,
+        chiamata turgore cellulare, che è fondamentale per la rigidità dei tessuti
+        vegetali.
+    </p>
+</section>
+
+<section>
+    <h2>I mitocondri</h2>
+    <p>
+        I mitocondri sono organuli presenti sia nelle cellule vegetali sia in quelle
+        animali. Essi sono responsabili della respirazione cellulare, un processo
+        che permette di produrre energia sotto forma di ATP.
+    </p>
+    <p>
+        Anche se le piante producono energia con la fotosintesi, i mitocondri sono
+        comunque essenziali per utilizzare questa energia nelle attività cellulari.
+    </p>
+</section>
+
+<section>
+    <h2>Confronto con la cellula animale</h2>
+    <p>
+        La cellula vegetale si differenzia dalla cellula animale per la presenza
+        della parete cellulare, dei cloroplasti e del grande vacuolo centrale.
+        La cellula animale, invece, non possiede queste strutture.
+    </p>
+    <p>
+        Entrambi i tipi di cellule condividono però alcune componenti fondamentali,
+        come il nucleo, il citoplasma, la membrana cellulare e i mitocondri.
+    </p>
+</section>
+
+<section>
+    <h2>Importanza della cellula vegetale</h2>
+    <p>
+        La cellula vegetale è fondamentale per la vita sulla Terra. Grazie alla
+        fotosintesi clorofilliana, le piante producono ossigeno e sostanze nutritive
+        che costituiscono la base delle catene alimentari.
+    </p>
+    <p>
+        Senza le cellule vegetali, la vita come la conosciamo non sarebbe possibile,
+        poiché mancherebbero sia l’ossigeno sia il nutrimento necessario agli altri
+        organismi viventi.
+    </p>
+</section>
+
+<footer>
+    <p>Elaborato sulla cellula vegetale – solo testo</p>
+</footer>
+
+</body>
+</html>
